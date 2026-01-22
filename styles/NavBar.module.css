@@ -1,0 +1,79 @@
+:root {
+  --bg: #ffffff;
+  --text: #000000;
+  --muted: #212529;
+  --accent: #2491d1;
+}
+
+.header {
+  background: var(--bg);
+  box-shadow: 0 2px 5px -2px #e9e2e2;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 40px;
+}
+
+.left { display: flex; align-items: center; }
+.logo { height: 56px; width: auto; display: block; }
+.logoLink { display: inline-block }
+
+.center { flex: 1; display: flex; justify-content: center; }
+.links { list-style: none; display: flex; gap: 28px; margin: 0; padding: 0; align-items: center; }
+.links a { text-decoration: none; color: var(--text); font-weight: 400; font-size: 18px; letter-spacing: 1.5px; text-transform: uppercase; }
+
+.right { display: flex; align-items: center; gap: 12px; }
+.search { background: transparent; border: none; font-size: 18px; cursor: pointer }
+.socials { display: flex; gap: 8px; }
+.social { display: inline-flex; align-items: center; justify-content: center; background: var(--accent); color: #fff; border-radius: 12px; width: 30px; height: 30px; font-size: 12px; overflow: hidden; }
+.socialIcon { width: 18px; height: 18px; display: block; object-fit: contain; }
+
+/* Ensure any inline images align */
+.iconImage { width: 20px; height: 20px; display: block; object-fit: contain; }
+
+.collapsedDesktop { display: none; width: 26px; height: auto; }
+.collapsedMobile { display: none; width: 18px; height: auto; }
+
+.hamburger { display: none; background: transparent; border: none; padding: 8px; cursor: pointer }
+.hb { display: block; width: 22px; height: 2px; background: var(--muted); margin: 4px 0; }
+
+.mobileMenu { display: none; }
+
+/* Tablet */
+@media (max-width: 1023px) {
+  .container { padding: 12px 32px; }
+  .logo { height: 48px; }
+  .links a { font-size: 16px }
+}
+
+/* Mobile: collapse links, show hamburger */
+@media (max-width: 767px) {
+  .center { display: none; }
+  .socials { display: none; }
+  .search { display: none; }
+  .hamburger { display: inline-flex; }
+  .logo { height: 40px }
+
+  .mobileMenu { display: none; background: var(--bg); }
+  .mobileMenu.open { display: block; }
+  .mobileMenu ul { list-style: none; padding: 12px 16px; margin: 0; }
+  .mobileMenu li { padding: 10px 0; border-bottom: 1px solid #f0f0f0 }
+  .mobileMenu a { text-decoration: none; color: var(--muted); font-weight: 600 }
+}
+
+/* Show collapsed tablet icon, hide small icon */
+@media (max-width: 1023px) {
+  .collapsedDesktop { display: block; }
+  .collapsedMobile { display: none; }
+}
+
+/* On very small screens, show the smaller collapsed icon */
+@media (max-width: 767px) {
+  .collapsedDesktop { display: none; }
+  .collapsedMobile { display: block; }
+}

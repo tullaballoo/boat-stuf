@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=BenchNine:wght@400;700&display=swap');
+
+/* Minimal global styles */
+html,body,#__next {
+  height: 100%;
+}
+body {
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-family: 'BenchNine', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  color: #000;
+}
+
+main {
+  max-width: 780px;
+  margin: 0 auto;
+}
