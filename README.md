@@ -61,6 +61,12 @@ This project uses Figma MCP to access design assets in real-time. Assets referen
 
 **Important:** The Figma desktop app must be running for assets to load properly.
 
+📖 **See [FIGMA_MCP_GUIDE.md](./FIGMA_MCP_GUIDE.md) for detailed documentation**, including:
+- How Figma MCP works
+- Troubleshooting common issues
+- Production deployment strategies
+- Best practices
+
 ## Project Structure
 
 - `pages/` - Next.js pages
